@@ -2,3 +2,7 @@
 	path = EliJ
 	url = https://github.com/Robert-DeForrest-Reynolds/EliJ
 	branch = main
+[submodule "ExoFyle"]
+	path = ExoFyle
+	url = ../ExoFyle.git
+	branch = Main
